@@ -4,7 +4,7 @@ import AuthPage from "./components/AuthPage";
 import Dashboard from "./components/Dashboard";
 import Toast from "./components/Toast";
 import "./styles/styles.css";
-const API_BASE = "https://qma-backend-io7l.onrender.com";
+const API_BASE = "https://qma-backend-io7l.onrender.com/api";
 
 function App() {
   const [user, setUser] = useState(null);
